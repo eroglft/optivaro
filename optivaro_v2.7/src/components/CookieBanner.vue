@@ -5,7 +5,7 @@
         <div class="cb-inner">
 
           <div class="cb-top">
-            <div class="cb-icon">🍪</div>
+            
             <div class="cb-text">
               <h3 class="cb-title">Wir respektieren Ihre Privatsphäre</h3>
               <p class="cb-desc">
@@ -115,10 +115,10 @@ defineExpose({ open: () => { visible.value = true } })
 <style scoped>
 .cookie-banner {
   position:fixed; bottom:0; left:0; right:0; z-index:9999;
-  background:rgba(8,18,34,0.98);
+  background:var(--card);
   border-top:1px solid rgba(201,168,76,0.3);
   backdrop-filter:blur(20px);
-  box-shadow:0 -8px 40px rgba(0,0,0,0.5);
+  box-shadow:0 -4px 24px rgba(0,0,0,0.12);
 }
 .cb-inner { max-width:1100px; margin:0 auto; padding:20px 32px; display:flex; flex-direction:column; gap:14px; }
 .cb-top { display:flex; gap:16px; align-items:flex-start; }
@@ -130,7 +130,7 @@ defineExpose({ open: () => { visible.value = true } })
 .cb-link:hover { text-decoration:underline; }
 
 /* Details table */
-.cb-details { background:rgba(21,36,56,0.8); border:1px solid var(--border); border-radius:10px; padding:14px; }
+.cb-details { background:var(--card-sub); border:1px solid var(--border); border-radius:10px; padding:14px; }
 .cd-table { display:flex; flex-direction:column; gap:0; }
 .cd-row { display:grid; grid-template-columns:140px 1fr 110px 140px; gap:10px; padding:8px 10px; border-bottom:1px solid rgba(255,255,255,0.05); font-size:12px; align-items:center; }
 .cd-row:last-child { border-bottom:none; }
@@ -144,7 +144,7 @@ defineExpose({ open: () => { visible.value = true } })
 .cb-details-btn { background:none; border:1px solid var(--border); color:var(--white-dim); padding:7px 14px; border-radius:8px; font-size:12px; cursor:pointer; transition:all 0.2s; font-family:var(--font-b); }
 .cb-details-btn:hover { border-color:var(--border-hover); color:var(--white); }
 .cb-btns { display:flex; gap:10px; }
-.cb-reject { background:rgba(255,255,255,0.06); border:1.5px solid var(--border); color:var(--white-dim); padding:10px 20px; border-radius:10px; font-size:13px; cursor:pointer; font-family:var(--font-b); transition:all 0.2s; }
+.cb-reject { background:transparent; border:1.5px solid var(--border); color:var(--white-dim); padding:10px 20px; border-radius:10px; font-size:13px; cursor:pointer; font-family:var(--font-b); transition:all 0.2s; }
 .cb-reject:hover { border-color:var(--border-hover); color:var(--white); }
 .cb-accept { background:linear-gradient(135deg,var(--gold),var(--gold-light)); color:var(--navy); border:none; padding:10px 24px; border-radius:10px; font-size:13px; font-weight:700; cursor:pointer; font-family:var(--font-b); transition:all 0.2s; }
 .cb-accept:hover { transform:translateY(-1px); box-shadow:0 4px 16px rgba(201,168,76,0.35); }

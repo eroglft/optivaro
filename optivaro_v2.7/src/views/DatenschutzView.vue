@@ -208,19 +208,19 @@ function scroll(id) {
 .ds-title { font-family:var(--font-d); font-size:clamp(28px,4vw,46px); font-weight:300; margin-bottom:8px; letter-spacing:0.02em; }
 .ds-meta { font-size:12px; color:var(--white-dim); }
 
-.ds-toc { background:rgba(21,36,56,0.88); border:1px solid var(--border); border-radius:14px; padding:20px 24px; }
+.ds-toc { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 24px; }
 .toc-title { font-size:12px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
 .toc-list { padding-left:18px; display:flex; flex-direction:column; gap:7px; }
 .toc-list li a { font-size:13px; color:var(--white-dim); cursor:pointer; transition:color 0.2s; text-decoration:none; }
 .toc-list li a:hover { color:var(--gold); }
 
 .ds-content { display:flex; flex-direction:column; gap:32px; }
-.ds-section { background:rgba(21,36,56,0.88); border:1px solid var(--border); border-radius:16px; padding:28px; }
+.ds-section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; }
 .ds-section h2 { font-family:var(--font-d); font-size:22px; font-weight:500; margin-bottom:14px; color:var(--gold-light); }
 .ds-section p { font-size:14px; color:var(--white-dim); line-height:1.7; margin-bottom:12px; }
 .ds-section p:last-child { margin-bottom:0; }
 
-.ds-box { background:rgba(13,27,46,0.6); border:1px solid var(--border); border-radius:10px; padding:16px; font-size:13px; color:var(--white-dim); line-height:1.7; }
+.ds-box { background:var(--card-sub); border:1px solid var(--border); border-radius:10px; padding:16px; font-size:13px; color:var(--white-dim); line-height:1.7; }
 .ds-box a { color:var(--gold); text-decoration:none; }
 .ds-box strong { color:var(--white); display:block; margin-bottom:6px; }
 
@@ -230,17 +230,17 @@ function scroll(id) {
 
 .ds-table-wrap { overflow-x:auto; border-radius:10px; border:1px solid var(--border); }
 .ds-table { width:100%; border-collapse:collapse; }
-.ds-table th { background:rgba(13,27,46,0.8); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold); padding:10px 14px; text-align:left; }
+.ds-table th { background:var(--card-sub); font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold); padding:10px 14px; text-align:left; }
 .ds-table td { padding:10px 14px; font-size:13px; color:var(--white-dim); border-top:1px solid rgba(255,255,255,0.05); }
 .ds-table tr:nth-child(even) td { background:rgba(255,255,255,0.02); }
 
 .ds-box-list { display:flex; flex-direction:column; gap:10px; }
-.ds-box-item { background:rgba(13,27,46,0.5); border:1px solid var(--border); border-radius:10px; padding:14px; }
+.ds-box-item { background:var(--card-sub); border:1px solid var(--border); border-radius:10px; padding:14px; }
 .ds-box-item strong { display:block; font-size:13px; color:var(--gold-light); margin-bottom:4px; }
 .ds-box-item p { font-size:13px; color:var(--white-dim); margin:0; }
 
 .rights-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
-.right-card { background:rgba(13,27,46,0.5); border:1px solid var(--border); border-radius:10px; padding:14px; }
+.right-card { background:var(--card-sub); border:1px solid var(--border); border-radius:10px; padding:14px; }
 .right-icon { font-size:22px; margin-bottom:6px; }
 .right-card strong { display:block; font-size:13px; color:var(--white); margin-bottom:4px; }
 .right-card p { font-size:12px; color:var(--white-dim); line-height:1.5; margin:0; }
@@ -248,7 +248,7 @@ function scroll(id) {
 .ds-highlight { background:rgba(201,168,76,0.08); border:1px solid rgba(201,168,76,0.2); border-radius:10px; padding:14px; font-size:13px; color:var(--white-dim); }
 .ds-highlight a { color:var(--gold); text-decoration:none; }
 
-.ds-contact { background:rgba(21,36,56,0.88); border:1px solid var(--border); border-radius:16px; padding:28px; text-align:center; }
+.ds-contact { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:28px; text-align:center; }
 .ds-contact h3 { font-family:var(--font-d); font-size:24px; font-weight:400; margin-bottom:8px; }
 .ds-contact p { font-size:14px; color:var(--white-dim); margin-bottom:16px; }
 

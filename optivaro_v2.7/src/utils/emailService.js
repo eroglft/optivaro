@@ -82,7 +82,7 @@ export async function sendContactNotification(d) {
     ? `⚖️ SAMMELKLAGE-ANFRAGE: ${d.name} — ${d.bankName || '?'}`
     : isDsgvo
       ? `🔒 DATENSCHUTZ-Anfrage: ${d.name}`
-      : `📬 Kontaktanfrage (${d.topicLabel}): ${d.name}`
+      : `📬 Neue Anmeldung (${d.topicLabel}): ${d.name}`
 
   const body = {
     access_key: WEB3FORMS_KEY,
@@ -107,6 +107,7 @@ export async function sendContactNotification(d) {
       '⚠️ Frist':     'Antwort innerhalb 30 Tage (DSGVO Art. 12)',
     }),
     Nachricht:  d.message || '—',
+    Quelle:     d.source  || '—',
   }
 
   try {

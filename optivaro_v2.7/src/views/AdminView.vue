@@ -28,7 +28,7 @@
         </button>
         <button class="side-item" :class="{ active: view === 'contacts' }" @click="view = 'contacts'">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="1.5"/></svg>
-          Kontaktanfragen
+          Anmeldungen
           <span class="side-badge" v-if="auth.contactRequests.length">{{ auth.contactRequests.length }}</span>
         </button>
         <button class="side-item" :class="{ active: view === 'contracts' }" @click="view = 'contracts'">
@@ -113,7 +113,7 @@
       <!-- CONTACTS VIEW -->
       <div v-if="view === 'contacts'" class="fade-up">
         <div class="main-header">
-          <div><p class="main-label">Administrator</p><h1 class="main-title">Kontaktanfragen</h1></div>
+          <div><p class="main-label">Administrator</p><h1 class="main-title">Anmeldungen & Anfragen</h1></div>
           <button class="btn-gold sm" @click="exportContacts">📥 Exportieren</button>
         </div>
         <div class="section-card">
@@ -122,17 +122,19 @@
             <div class="es-text">Noch keine Kontaktanfragen</div>
           </div>
           <table class="contract-table" v-else>
-            <thead><tr><th>Datum</th><th>Name</th><th>E-Mail</th><th>Thema</th><th>Details</th><th>Status</th><th></th></tr></thead>
+            <thead><tr><th>Datum</th><th>Name</th><th>Telefon</th><th>E-Mail</th><th>Interesse</th><th>Details</th><th>Status</th><th></th></tr></thead>
             <tbody>
               <tr v-for="r in auth.contactRequests" :key="r.id">
                 <td class="td-date">{{ fmtDateTime(r.createdAt) }}</td>
                 <td>{{ r.name }}</td>
+                <td><a v-if="r.phone" :href="`tel:${r.phone}`" style="color:inherit">{{ r.phone }}</a></td>
                 <td class="td-email">{{ r.email }}</td>
                 <td><span class="status-chip done">{{ r.topicLabel }}</span></td>
                 <td style="max-width:280px">
                   <div v-if="r.bankName" class="detail-line"><strong>Bank:</strong> {{ r.bankName }}</div>
                   <div v-if="r.kreditArt" class="detail-line"><strong>Kredit:</strong> {{ r.kreditArt }}</div>
                   <div v-if="r.kreditBetrag" class="detail-line"><strong>Betrag:</strong> {{ r.kreditBetrag }}</div>
+                  <div v-if="r.source" class="detail-line"><strong>Quelle:</strong> {{ r.source }}</div>
                   <div v-if="r.message" class="detail-line" style="color:var(--white-dim);font-size:12px">{{ r.message?.substring(0,80) }}{{ r.message?.length > 80 ? '…' : '' }}</div>
                 </td>
                 <td><span class="status-chip" :class="r.status === 'neu' ? 'new-chip' : 'done'">{{ r.status }}</span></td>

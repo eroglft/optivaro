@@ -125,10 +125,10 @@
 
 .imp-content { display:flex; flex-direction:column; gap:24px; }
 
-.imp-section { background:rgba(21,36,56,0.88); border:1px solid var(--border); border-radius:16px; padding:24px; }
+.imp-section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; }
 .imp-section h2 { font-family:var(--font-d); font-size:20px; font-weight:500; color:var(--gold-light); margin-bottom:14px; }
 
-.imp-box { background:rgba(13,27,46,0.5); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+.imp-box { background:var(--card-sub); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
 .imp-table { width:100%; border-collapse:collapse; }
 .imp-table tr { border-bottom:1px solid rgba(255,255,255,0.05); }
 .imp-table tr:last-child { border-bottom:none; }
