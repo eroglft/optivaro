@@ -3,9 +3,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import { createPinia } from 'pinia'
 import App from './App.vue'
 import HomeView from './views/HomeView.vue'
-import AnbieterView from './views/AnbieterView.vue'
-import RechnerView from './views/RechnerView.vue'
-import OrderView from './views/OrderView.vue'
+import AnmeldenView from './views/AnmeldenView.vue'
 import KontaktView from './views/KontaktView.vue'
 import DatenschutzView from './views/DatenschutzView.vue'
 import LoginView from './views/LoginView.vue'
@@ -18,9 +16,11 @@ const router = createRouter({
   history: createWebHistory(),
   routes: [
     { path: '/',            component: HomeView },
-    { path: '/anbieter',    component: AnbieterView },
-    { path: '/rechner',     component: RechnerView },
-    { path: '/vertrag',     component: OrderView },
+    { path: '/anmelden/:thema?', component: AnmeldenView },
+    // Alte Tarif-Seiten: bestehende Links landen bei der Anmeldung
+    { path: '/anbieter',    redirect: '/anmelden/energie' },
+    { path: '/rechner',     redirect: '/anmelden/energie' },
+    { path: '/vertrag',     redirect: '/anmelden/energie' },
     { path: '/kontakt',     component: KontaktView },
     { path: '/datenschutz', component: DatenschutzView },
     { path: '/login',       component: LoginView },
@@ -34,7 +34,7 @@ const router = createRouter({
       }
     },
   ],
-  scrollBehavior: () => ({ top: 0 })
+  scrollBehavior: (to) => to.hash ? { el: to.hash } : { top: 0 }
 })
 
 const pinia = createPinia()

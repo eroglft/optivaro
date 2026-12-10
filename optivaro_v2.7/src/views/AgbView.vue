@@ -177,13 +177,13 @@ function scroll(id) {
 .agb-header { text-align:center; }
 .agb-title { font-family:var(--font-d); font-size:clamp(26px,4vw,42px); font-weight:300; margin-bottom:8px; }
 .agb-meta { font-size:12px; color:var(--white-dim); }
-.agb-toc { background:rgba(21,36,56,0.88); border:1px solid var(--border); border-radius:14px; padding:20px 24px; }
+.agb-toc { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 24px; }
 .toc-title { font-size:11px; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
 .toc-list { padding-left:18px; display:flex; flex-direction:column; gap:7px; }
 .toc-list li a { font-size:13px; color:var(--white-dim); cursor:pointer; text-decoration:none; transition:color 0.2s; }
 .toc-list li a:hover { color:var(--gold); }
 .agb-content { display:flex; flex-direction:column; gap:20px; }
-.agb-section { background:rgba(21,36,56,0.88); border:1px solid var(--border); border-radius:16px; padding:24px; }
+.agb-section { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; }
 .agb-section h2 { font-family:var(--font-d); font-size:20px; font-weight:500; color:var(--gold-light); margin-bottom:14px; padding-bottom:10px; border-bottom:1px solid var(--border); }
 .agb-section p { font-size:13px; color:var(--white-dim); line-height:1.7; margin-bottom:10px; }
 .agb-section p:last-child { margin-bottom:0; }
@@ -199,12 +199,12 @@ function scroll(id) {
 /* Widerrufs section */
 .widerrufs-section { border-color:rgba(201,168,76,0.3); }
 .wr-badge { display:inline-flex; background:rgba(201,168,76,0.15); border:1px solid var(--gold-dim); border-radius:20px; padding:4px 14px; font-size:11px; color:var(--gold); margin-bottom:12px; }
-.widerrufs-box { background:rgba(13,27,46,0.7); border:1px solid rgba(201,168,76,0.2); border-radius:12px; padding:20px; margin-top:12px; }
+.widerrufs-box { background:var(--card-sub); border:1px solid rgba(201,168,76,0.2); border-radius:12px; padding:20px; margin-top:12px; }
 .widerrufs-box h3 { font-size:14px; font-weight:700; color:var(--gold); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:14px; }
 .widerrufs-box h4 { font-size:13px; font-weight:600; color:var(--white); margin:14px 0 8px; }
 .widerrufs-box p { font-size:13px; color:var(--white-dim); line-height:1.65; margin-bottom:8px; }
 .widerrufs-box strong { color:var(--white); }
-.musterwiderruf { background:rgba(255,255,255,0.03); border:1px dashed rgba(255,255,255,0.15); border-radius:8px; padding:14px; margin-top:14px; }
+.musterwiderruf { background:rgba(255,255,255,0.03); border:1px dashed var(--border); border-radius:8px; padding:14px; margin-top:14px; }
 .musterwiderruf strong { display:block; font-size:13px; color:var(--gold-light); margin-bottom:10px; }
 .musterwiderruf p { font-size:12px; color:var(--white-muted); margin-bottom:5px; line-height:1.55; }
 
